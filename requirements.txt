@@ -1,0 +1,29 @@
+# ECG Arrhythmia Classification - Dependencies
+
+# Data handling and signal processing
+wfdb>=4.1.0
+neurokit2>=0.2.0
+biosppy>=0.8.0
+scipy>=1.10.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Machine learning
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+
+# Deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Explainability
+shap>=0.42.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+jupyter>=1.0.0

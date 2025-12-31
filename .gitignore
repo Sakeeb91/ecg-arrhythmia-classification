@@ -1,0 +1,49 @@
+# Data
+data/
+*.mat
+*.hea
+*.dat
+
+# Models
+models/*.pt
+models/*.pth
+models/*.pkl
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.eggs/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+runs/
+
+# Temporary
+tmp/
+temp/
